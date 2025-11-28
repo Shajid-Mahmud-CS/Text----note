@@ -1,0 +1,24 @@
+Transfer file 
+
+Go to the Destination Folder
+git clone --bare (git link)
+go to bare repo (ex: cd xyz.git)
+git push --mirror newdestination (x:/username@git.com/xyz)
+cd ..
+rmdir /s /q baregit  
+
+
+secret key issue:
+
+1.delete secret key from the main file:
+
+clear that file
+clear the history:
+
+2.Then remove the history for which:
+
+git clone --bare
+go to bare (ex:cd xyz)
+pip install git-filter-repo
+git filter-repo --path YOUR_PATH --invert-paths
+git push --mirror newdestination (x:/username@git.com/xyz)
